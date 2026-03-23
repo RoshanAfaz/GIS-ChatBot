@@ -1,0 +1,9 @@
+flask
+flask-cors
+geopandas
+pandas
+shapely
+requests
+python-dotenv
+groq
+openai
